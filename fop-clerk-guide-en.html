@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FOP Clerk: user guide</title><style>body{font:15px/1.55 'Segoe UI',Arial,sans-serif;max-width:820px;margin:28px auto;padding:0 18px;color:#1f2937}
+h1{font-size:28px;margin:0 0 6px}h2{font-size:21px;margin:30px 0 8px;padding-top:6px;border-top:1px solid #e5e7eb}h3{font-size:17px;margin:20px 0 6px}
+p{margin:8px 0}li{margin:4px 0}code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:.92em}a{color:#0f6b4a}
+@media print{body{margin:0;max-width:none}h2{break-after:avoid}}</style></head><body><h1>FOP Clerk: user guide</h1>
+<p>A Windows program for Ukrainian sole proprietors (FOP). It takes your income and expenses, calculates taxes and deadlines and prepares report files for the electronic cabinet of the Tax Service (DPS). The documents, forms and reports it produces, and the examples, are in Ukrainian only.</p>
+<h2>1. What the program does and does not do</h2>
+<p>It does: keeps a log of income and expenses, calculates the single tax, military levy and social contribution (ESV), watches the income limit, prepares declaration files and other forms, makes invoices, acts and delivery notes in PDF, reminds you of deadlines.</p>
+<p>It does not: <b>sign or send reports</b>. You upload the ready file to the DPS electronic cabinet yourself, sign it with your own key and send it. Check every report before filing: the program does not replace an accountant or tax advice.</p>
+<p>All your data stays on your computer only. It is not sent to any server.</p>
+<h2>2. Installation</h2>
+<ol>
+<li>Download <code>FOP-Clerk-1.0.exe</code> from the program page: <a href="https://github.com/drugoj00/fop-clerk/releases/latest">https://github.com/drugoj00/fop-clerk/releases/latest</a></li>
+<li>Run it. Administrator rights are not needed.</li>
+<li>If Windows shows &quot;Windows protected your PC&quot; (SmartScreen), press <b>More info</b>, then <b>Run anyway</b>. The installer has no publisher certificate yet, so the warning is expected.</li>
+<li>A &quot;FOP Clerk&quot; shortcut appears on the desktop.</li>
+</ol>
+<p>You need Windows 10 (1809 or newer) or Windows 11, 64-bit. Internet is needed to check forms and to enter the cabinet; entering the cabinet also needs Google Chrome.</p>
+<h2>3. First start: fill in the profile</h2>
+<p>Open the <b>FOP profile</b> tab and enter the data exactly as in your DPS cabinet: tax number (10 digits), full name, address, tax office code (3-4 digits, for example 829), KVED activity codes, taxation system and group (single tax group 1, 2, 3 or the general system), VAT payer or not, number of employees, IBAN of your business account if you want it on invoices.</p>
+<p>The quick way: the <b>Fill in from the tax cabinet</b> button. The program opens Chrome, you choose your key file and enter its password, and the data is filled in. The password is not sent anywhere. If you keep the box «Remember the password on this computer» ticked, it is stored encrypted by Windows and the program logs in by itself next time, even after the cabinet session has ended. This is the password of your signature key: untick the box on a shared computer.</p>
+<p>Press <b>Save profile</b>.</p>
+<h2>4. Income and expenses</h2>
+<h3>Income tab</h3>
+<p>Add every receipt: date, amount in hryvnias, note or supporting document. Enter a refund to a buyer with a minus sign.</p>
+<p>Other ways:</p>
+<ul>
+<li><b>Import statement…</b>: choose a CSV file downloaded from your bank. A tick means &quot;record as income&quot;. Already recorded operations, transfers between your own accounts and other currencies are unticked by default. Check every line: whether it is income is your decision.</li>
+<li><b>Statement straight from the bank</b>: PrivatBank, monobank or PUMB with your own access key. The program <b>only reads</b> the statement. Free: one statement, no more than a month.</li>
+</ul>
+<h3>Expenses tab</h3>
+<p>Needed for the general taxation system and the ledger. Enter amounts without VAT. <b>Export ledger (CSV)</b> saves the book; the fixed assets block calculates depreciation.</p>
+<h2>5. Today tab</h2>
+<p>The main screen: income for the quarter and the year, the <b>income limit</b>, taxes due for the period, upcoming deadlines, DPS forms with their versions and DPS news.</p>
+<h2>6. How to prepare and file a report</h2>
+<ol>
+<li>Open the <b>Reports</b> tab.</li>
+<li>Choose the year, the period and the report type (&quot;Звітна&quot; for a normal first filing).</li>
+<li>Press <b>Generate</b>. The program calculates, checks the XML against the official schema and shows warnings. Read them.</li>
+<li>Press <b>Save XML to files…</b>.</li>
+<li>Open the DPS cabinet (cabinet.tax.gov.ua) and sign in with your key. The cabinet is in Ukrainian.</li>
+<li>Open «Введення звітності» (Report entry) → year and month → «Створити» (Create) → choose the form → «Імпортувати XML з пристрою» (Import XML from device).</li>
+<li>Compare the fields, press «Перевірити» (Check).</li>
+<li><b>Sign with your key and send.</b> You do this yourself.</li>
+</ol>
+<p>For employers (<b>Employees</b> tab) the program prepares the quarterly package. VAT payers have the <b>VAT</b> tab.</p>
+<h2>7. Forms tab: any other cabinet form</h2>
+<p>The program has 177 DPS cabinet forms: applications, requests, tax invoices and more. Form names and fields are in Ukrainian, as in the cabinet. Find a form by name or code, open it (profile data is filled in), complete it, press <b>Check</b>, then <b>Save XML…</b> and upload it as in section 6.</p>
+<p>For a software cash register (PRRO) use 20-ОПП, then 1-ПРРО, then the notice about the cashier&#x27;s key certificate (5-ПРРО).</p>
+<h3>The &quot;Save to the cabinet&quot; button (Pro)</h3>
+<p>On an open form press <b>&quot;Save to the cabinet&quot;</b>: the program signs in to the DPS cabinet, creates a draft with this document and opens it. Check it, then sign and send it yourself: the program signs and files nothing. Add annexes in the cabinet with the &quot;+ Додаток&quot; button.</p>
+<h3>Create tab (Pro)</h3>
+<p>Write in your own words what you need, for example &quot;I want to hire a salesperson&quot; or &quot;I need a no-debt certificate&quot;, and press <b>&quot;Suggest&quot;</b>. The program shows the steps in order with buttons that open the right form or tab. It works on your computer; the text is not sent anywhere.</p>
+<h3>AI tab (AI plan)</h3>
+<p>For questions the ready hints do not cover: describe what happened and press <b>&quot;Ask the AI&quot;</b>. The AI explains what to do and, if needed, drafts a letter to the tax office: <b>&quot;Open as a letter&quot;</b> moves it into the letter form with your details. Your question is sent to an AI service (Anthropic); your business data and income are not sent. Do not type passwords, keys or card numbers. The AI can be wrong, so check the answer before filing.</p>
+<h2>8. Calendar, reminders and the tray icon</h2>
+<p>The <b>Calendar</b> tab shows deadlines for the chosen period.</p>
+<p>While the program runs there is a <b>tray icon</b> near the clock. Right-click it to open the program, see upcoming deadlines or quit. In the <b>View</b> menu:</p>
+<ul>
+<li><b>Tray icon</b>: show or hide the icon;</li>
+<li><b>Minimize to tray instead of closing</b>: the window hides and the program keeps reminding you;</li>
+<li><b>Start with Windows in the tray</b>: the program starts with the computer without a window.</li>
+</ul>
+<p>If there is a deadline within 7 days, once a day the program shows its own small window near the clock. It appears even when Windows notifications are off, does not interrupt typing and stays until you close it.</p>
+<p>With Pro, <b>Reminders…</b> also sends deadlines to Telegram and e-mail even when the program is closed: turn on daily sending and choose the time. If the computer is off, the message goes the next time it is on.</p>
+<p><b>Signature key expiry.</b> The program learns the date when logging in to the cabinet (the field «Signature key valid until» in the profile, you can also type it) and from 60 days before it reminds you every day to renew the key.</p>
+<p>Menu <b>Help</b> → <b>User guide</b> (F1) opens this guide.</p>
+<p><b>Changes in the law</b> appear on the Today tab (first in the news, in bold) and in a window near the clock. The author adds them after checking the source; the program fetches them once a day.</p>
+<p><b>Cabinet data updates by itself</b> if the key password is remembered: once a week the program logs in quietly, without windows, and corrects what has changed. If the cabinet was down it tries again later.</p>
+<h2>9. Documents (PDF)</h2>
+<p><b>Documents (PDF)…</b> on the Today screen: «Рахунок на оплату» (invoice), «Акт наданих послуг» (service act) or «Видаткова накладна» (delivery note). Enter the buyer and the lines, press <b>Save PDF</b>. Details come from the profile. The document is in Ukrainian. Logo, signature and a payment QR code need Pro.</p>
+<h2>10. Backups</h2>
+<p>Menu <b>Help</b> → <b>Back up and restore data…</b>: <b>Save a backup…</b> puts everything into one file, <b>Restore from a backup…</b> brings it back, <b>Folder for daily backups…</b> makes a copy every day (a USB stick or a cloud folder is best). Make a backup before reinstalling Windows or updating the program.</p>
+<h2>11. Checking DPS forms and rates</h2>
+<p><b>Tax forms</b> tab → <b>Check forms now</b> compares form versions with the cabinet list. Tax rates, minimum wage and limits are built into the program and are updated with new builds of the program.</p>
+<h2>12. Several FOPs and Pro</h2>
+<p>Free for one FOP. Pro (200 UAH a month or 2000 UAH a year, up to 5 FOPs, one computer) adds several FOPs, employer reports, VAT, unlimited bank statements, Telegram and e-mail reminders, income limit forecast, foreign currency income at the NBU rate, the income book in Excel and PDF, logo, signature and QR on invoices.</p>
+<p><b>AI plan</b>: 500 UAH a month or 5000 UAH a year. Everything in Pro plus the AI tab, up to 100 questions per 30 days and no more than 25 a day.</p>
+<p>To buy: <b>Help</b> → <b>Pro licence…</b> → <b>Buy or renew Pro</b>, choose the term and the number of FOPs, scan the QR code in your bank&#x27;s app and pay. Do not change the payment purpose. The key switches on by itself, usually within an hour, at most within a day.</p>
+<p>Keep the key. <b>One key works on one computer.</b> To move it, press <b>Unbind from this computer</b> on the old one, then enter the key on the new one and press <b>Activate</b>.</p>
+<h2>13. Updating the program</h2>
+<p>Menu <b>Help</b> → <b>Update the program…</b>. The program checks GitHub for a newer build, asks you, downloads it, verifies the checksum, installs over the old one and opens again. Your data and key are kept. Once a day it checks by itself and only tells you; nothing is installed without your consent.</p>
+<h2>14. Language and theme</h2>
+<p><b>View</b> menu: Ukrainian, Russian or English interface, light or dark theme. This guide opens in the interface language. Documents, forms and examples stay in Ukrainian.</p>
+<h2>15. Common questions</h2>
+<p><b>The installer is blocked by Windows.</b> Press More info → Run anyway. Download only from the program page on GitHub.</p>
+<p><b>I paid for Pro but have no key.</b> Wait: it usually takes up to an hour. Press <b>Refresh</b> in the licence window. If there is nothing after a day, write to the Telegram channel @FOP_clerk with the payment receipt.</p>
+<p><b>&quot;No connection&quot;.</b> Check the internet. Your data and calculations work without it.</p>
+<p><b>The cabinet rejected the file.</b> Read the cabinet message, fix the field in the program and generate the file again.</p>
+<h2>Support</h2>
+<p>Telegram channel <a href="https://t.me/FOP_clerk">https://t.me/FOP_clerk</a>. Program page: <a href="https://drugoj00.github.io/fop-clerk.html">https://drugoj00.github.io/fop-clerk.html</a></p></body></html>

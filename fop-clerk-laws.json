@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-08",
+  "items": [
+    {
+      "id": "2026-10-28-budget-2027-first-reading",
+      "date": "2026-10-28",
+      "uk": "Проєкт Держбюджету-2027 пройшов перше читання: мінімальна зарплата 9546 грн з 01.01.2027 (ще не закон, суми податків можуть змінитися)",
+      "ru": "Проект Госбюджета-2027 прошёл первое чтение: минимальная зарплата 9546 грн с 01.01.2027 (ещё не закон, суммы налогов могут измениться)",
+      "en": "The 2027 state budget bill passed first reading: minimum wage 9546 UAH from 01.01.2027 (not yet law, tax amounts may change)",
+      "url": "https://news.dtkt.ua/state/laws-and-regulations/115550-vru-priiniala-u-i-citanni-projekt-derzbiudzetu-2027-osnovni-pokazniki-ta-minimumi"
+    },
+    {
+      "id": "2026-10-26-martial-law-2027-01-29",
+      "date": "2026-10-26",
+      "uk": "Воєнний стан продовжено до 29.01.2027",
+      "ru": "Военное положение продлено до 29.01.2027",
+      "en": "Martial law extended until 29.01.2027",
+      "url": "https://www.golos.com.ua/article/393216"
+    }
+  ],
+  "params": {
+    "воєнний_стан": {
+      "діє_до": "2027-01-29"
+    }
+  }
+}
