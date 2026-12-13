@@ -5,11 +5,11 @@ p{margin:8px 0}li{margin:4px 0}code{background:#f3f4f6;padding:1px 5px;border-ra
 <p>A Windows program for Ukrainian sole proprietors (FOP). It takes your income and expenses, calculates taxes and deadlines and prepares report files for the electronic cabinet of the Tax Service (DPS). The documents, forms and reports it produces, and the examples, are in Ukrainian only.</p>
 <h2>1. What the program does and does not do</h2>
 <p>It does: keeps a log of income and expenses, calculates the single tax, military levy and social contribution (ESV), watches the income limit, prepares declaration files and other forms, makes invoices, acts and delivery notes in PDF, reminds you of deadlines.</p>
-<p>It does not: <b>sign or send reports</b>. You upload the ready file to the DPS electronic cabinet yourself, sign it with your own key and send it. Check every report before filing: the program does not replace an accountant or tax advice.</p>
+<p>It does not: <b>sign or send anything without your consent</b>. You upload the ready file to the DPS electronic cabinet yourself, sign it with your own key and send it, or (Pro) press <b>&quot;Sign and submit&quot;</b> and the program does it for you. Check every report before filing: the program does not replace an accountant or tax advice.</p>
 <p>All your data stays on your computer only. It is not sent to any server.</p>
 <h2>2. Installation</h2>
 <ol>
-<li>Download <code>FOP-Clerk-1.0.exe</code> from the program page: <a href="https://github.com/drugoj00/fop-clerk/releases/latest">https://github.com/drugoj00/fop-clerk/releases/latest</a></li>
+<li>Download <code>FOP-Clerk-2.0.exe</code> from the program page: <a href="https://github.com/drugoj00/fop-clerk/releases/latest">https://github.com/drugoj00/fop-clerk/releases/latest</a></li>
 <li>Run it. Administrator rights are not needed.</li>
 <li>If Windows shows &quot;Windows protected your PC&quot; (SmartScreen), press <b>More info</b>, then <b>Run anyway</b>. The installer has no publisher certificate yet, so the warning is expected.</li>
 <li>A &quot;FOP Clerk&quot; shortcut appears on the desktop.</li>
@@ -43,11 +43,13 @@ p{margin:8px 0}li{margin:4px 0}code{background:#f3f4f6;padding:1px 5px;border-ra
 <li><b>Sign with your key and send.</b> You do this yourself.</li>
 </ol>
 <p>For employers (<b>Employees</b> tab) the program prepares the quarterly package. VAT payers have the <b>VAT</b> tab.</p>
+<h3>The &quot;Sign and submit&quot; button (Pro)</h3>
+<p>It is on the <b>Reports</b> tab (after generating) and on an open form in Blanks. The program shows what exactly will be submitted (tax ID, forms, period, main figures), takes your key file and password and waits for you to tick the consent box. Then it signs in to the DPS cabinet, uploads the report with annexes, checks it there, signs it with your key and submits it. If the cabinet check finds errors, nothing is submitted: the program shows them. If submitting fails, press <b>&quot;Open in the browser&quot;</b>: the cabinet opens on the same document and you can finish it by hand. A submission cannot be cancelled, only corrected with a new report. Check the DPS receipt in the cabinet.</p>
 <h2>7. Forms tab: any other cabinet form</h2>
 <p>The program has 177 DPS cabinet forms: applications, requests, tax invoices and more. Form names and fields are in Ukrainian, as in the cabinet. Find a form by name or code, open it (profile data is filled in), complete it, press <b>Check</b>, then <b>Save XML…</b> and upload it as in section 6.</p>
 <p>For a software cash register (PRRO) use 20-ОПП, then 1-ПРРО, then the notice about the cashier&#x27;s key certificate (5-ПРРО).</p>
 <h3>The &quot;Save to the cabinet&quot; button (Pro)</h3>
-<p>On an open form press <b>&quot;Save to the cabinet&quot;</b>: the program signs in to the DPS cabinet, creates a draft with this document and opens it. Check it, then sign and send it yourself: the program signs and files nothing. Add annexes in the cabinet with the &quot;+ Додаток&quot; button.</p>
+<p>On an open form press <b>&quot;Save to the cabinet&quot;</b>: the program signs in to the DPS cabinet, creates a draft with this document and opens it. The program puts the declaration annexes into the draft together with it. Check it, then sign and send it yourself or use <b>&quot;Sign and submit&quot;</b>.</p>
 <h3>Create tab (Pro)</h3>
 <p>Write in your own words what you need, for example &quot;I want to hire a salesperson&quot; or &quot;I need a no-debt certificate&quot;, and press <b>&quot;Suggest&quot;</b>. The program shows the steps in order with buttons that open the right form or tab. It works on your computer; the text is not sent anywhere.</p>
 <h3>AI tab</h3>
